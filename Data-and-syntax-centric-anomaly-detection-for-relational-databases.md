@@ -1,2 +1,2 @@
 # Abstract
-* 
+* Protecting against attacks aim at exfiltrating data requires complementing existing security techniques, such as access control and encryption, with tools able to detect anomalies in data accesses. 
