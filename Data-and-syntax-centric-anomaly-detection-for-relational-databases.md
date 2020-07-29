@@ -4,4 +4,25 @@
 * RBAC -> naive baysian classifier. And multi-labeling classifier to enhance accuracy when the access patterns are common to multiple roles.
 * when the DBMS does not apply RBAC we apply the COBWEB clustering method.
 # Introduction
-* 
+* Such technique creates profiles of users’
+data access patterns and then uses these profiles to
+detect anomalies in new accesses. Approaches for
+AD for database systems can be categorized into:
+(1) syntax-based approaches2–4 by which the access profiles consist of features extracted from the query
+syntax and (2) data-based approaches5 by which the
+profiles are created based on the actual data
+(or sample of data) returned by the queries. These
+approaches have drawbacks, including being specific
+to only one DBMS (e.g., PostgreSQL), having overhead at run time for inspecting the returned data, or
+being unable to deal with applications that retrieve
+data according to a retrieval loop consisting of
+several fetch operations.
+* An important issue in the design of the system
+is how to model and extract information for characterizing the data retrieved by queries. A critical
+requirement is that the query has to be analyzed
+before being submitted to the monitored database.
+Therefore, an approach based on analyzing the data
+returned by the query5 would not be suitable. To
+address this issue, we rely on the query selectivity as
+estimated by the PostgreSQL DBMS optimizer. Such
+estimates are included as part of the access profiles.
