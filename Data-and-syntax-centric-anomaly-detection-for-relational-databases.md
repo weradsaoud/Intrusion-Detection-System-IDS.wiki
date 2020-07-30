@@ -26,3 +26,5 @@ returned by the query5 would not be suitable. To
 address this issue, we rely on the query selectivity as
 estimated by the PostgreSQL DBMS optimizer. Such
 estimates are included as part of the access profiles.
+# METHODOLOGY AND SYSTEM ARCHITECTURE
+
