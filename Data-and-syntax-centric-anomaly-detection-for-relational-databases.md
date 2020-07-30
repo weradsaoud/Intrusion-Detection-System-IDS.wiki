@@ -27,4 +27,9 @@ address this issue, we rely on the query selectivity as
 estimated by the PostgreSQL DBMS optimizer. Such
 estimates are included as part of the access profiles.
 # METHODOLOGY AND SYSTEM ARCHITECTURE
-
+![](https://github.com/weradsaoud/Intrusion-Detection-System-IDS/blob/master/Capture.PNG)
+* It is the mediator’s task to load and
+update the parser and optimizer with information on
+the schema and statistics of the data stored at the
+T-DBMS.
+* 
