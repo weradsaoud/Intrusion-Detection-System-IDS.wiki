@@ -45,4 +45,10 @@ stores the projection relation information. The entries
 in the array corresponding to tables accessed in the
 query will have the value 1, whereas the others will
 be 0. PA contains the projection attribute information in the TARGET_LIST of the query.
+# ANOMALY DETECTION
+## Role-Based Anomaly Detection
+* two different types
+of classifiers: (1) the naive Bayesian classifier (NBC)
+and (2) the multilabeling classifier (MLC).
+### The Naive Bayesian Classifier
 
