@@ -32,4 +32,5 @@ estimates are included as part of the access profiles.
 update the parser and optimizer with information on
 the schema and statistics of the data stored at the
 T-DBMS.
-* 
+# QUERY REPRESENTATION
+
