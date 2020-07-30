@@ -33,4 +33,5 @@ update the parser and optimizer with information on
 the schema and statistics of the data stored at the
 T-DBMS.
 # QUERY REPRESENTATION
+![](https://github.com/weradsaoud/Intrusion-Detection-System-IDS/blob/master/query%20representation.PNG)
 
