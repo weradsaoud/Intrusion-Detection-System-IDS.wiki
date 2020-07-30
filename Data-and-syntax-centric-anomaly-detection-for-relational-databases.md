@@ -34,4 +34,15 @@ the schema and statistics of the data stored at the
 T-DBMS.
 # QUERY REPRESENTATION
 ![](https://github.com/weradsaoud/Intrusion-Detection-System-IDS/blob/master/query%20representation.PNG)
+* SR contains information about the output of the query,
+while the others are a representation of the query
+syntax as follows. c corresponds to the type of the
+command issued by the user. PR indicates the tables
+accessed by the query and whose data appear in the
+query result. It is a binary array whose length is
+equal to the number of tables in the database that
+stores the projection relation information. The entries
+in the array corresponding to tables accessed in the
+query will have the value 1, whereas the others will
+be 0. PA contains the projection attribute information in the TARGET_LIST of the query.
 
