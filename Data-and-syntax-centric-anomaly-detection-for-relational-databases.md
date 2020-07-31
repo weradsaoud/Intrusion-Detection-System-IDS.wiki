@@ -51,4 +51,4 @@ be 0. PA contains the projection attribute information in the TARGET_LIST of the
 of classifiers: (1) the naive Bayesian classifier (NBC)
 and (2) the multilabeling classifier (MLC).
 ### The Naive Bayesian Classifier
-
+[Pattern recognition Book](https://github.com/weradsaoud/Intrusion-Detection-System-IDS/blob/master/Pattern%20RecognitionAn%20Algorithmic%20Approach(Book).pdf)
